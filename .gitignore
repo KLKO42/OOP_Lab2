@@ -1,0 +1,14 @@
+
+x64/
+Debug/
+Release/
+.vs/
+
+*.user
+*.suo
+
+*.log
+*.txt
+!README.md
+*.json
+*.ppm
